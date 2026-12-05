@@ -4,9 +4,9 @@
   "account_id": 63045634,
   "range": {
     "from": "2020-01-01",
-    "to": "2026-12-03"
+    "to": "2026-12-04"
   },
-  "observed_on": "2026-12-03",
+  "observed_on": "2026-12-04",
   "collected_with": "gitbonsai 0.6.4",
   "language_colors": {
     "C#": "#7355dd",
@@ -3648,9 +3648,16 @@
     },
     {
       "date": "2026-12-03",
-      "total": 17,
+      "total": 22,
       "by_language": {
-        "Rust": 17
+        "Rust": 22
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "total": 9,
+      "by_language": {
+        "Rust": 9
       }
     }
   ],
