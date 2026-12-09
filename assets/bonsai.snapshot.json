@@ -3698,30 +3698,30 @@
       "date": "2026-10-10",
       "total": 4,
       "by_language": {
-        "HTML": 1,
-        "Rust": 3
+        "Rust": 4
       }
     },
     {
       "date": "2026-10-11",
       "total": 8,
       "by_language": {
-        "Rust": 8
+        "HTML": 1,
+        "Rust": 7
       }
     },
     {
       "date": "2026-10-13",
       "total": 3,
       "by_language": {
-        "HTML": 1,
-        "Rust": 2
+        "Rust": 3
       }
     },
     {
       "date": "2026-10-14",
       "total": 5,
       "by_language": {
-        "Rust": 5
+        "HTML": 1,
+        "Rust": 4
       }
     },
     {
@@ -3892,8 +3892,7 @@
       "date": "2026-12-08",
       "total": 3,
       "by_language": {
-        "HTML": 1,
-        "Rust": 2
+        "Rust": 3
       }
     }
   ],
