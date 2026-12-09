@@ -4,30 +4,61 @@
   "account_id": 63045634,
   "range": {
     "from": "2020-01-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
   },
-  "observed_on": "2026-12-07",
-  "collected_with": "gitbonsai 0.6.4",
+  "observed_on": "2026-12-08",
+  "collected_with": "gitbonsai 0.7.0",
   "language_colors": {
+    "Assembly": "#6e4c13",
+    "Astro": "#ff5a03",
+    "Batchfile": "#c1f12e",
+    "Blade": "#f7523f",
+    "C": "#555555",
     "C#": "#7355dd",
     "C++": "#f34b7d",
+    "CMake": "#da3434",
+    "CSS": "#663399",
     "Dart": "#00b4ab",
+    "Dockerfile": "#384d54",
+    "Elixir": "#8847b9",
+    "Fluent": "#ffcc33",
     "GDScript": "#355570",
+    "GLSL": "#5686a5",
+    "HLSL": "#aace60",
     "HTML": "#e34c26",
+    "Hack": "#878787",
     "Haskell": "#5e5086",
+    "Inno Setup": "#264b99",
     "Java": "#b07219",
     "JavaScript": "#f1e05a",
+    "Just": "#384d54",
     "Kotlin": "#a97bff",
     "Lua": "#000080",
+    "MDX": "#fcb32c",
+    "Makefile": "#427819",
+    "Mako": "#7e858d",
     "Markdown": "#083fa1",
+    "Mermaid": "#ff3670",
+    "Meson": "#007800",
+    "NSIS": null,
+    "Nix": "#7e7eff",
+    "Objective-C": "#438eff",
+    "Objective-C++": "#6866fb",
     "PHP": "#4f5d95",
+    "PLpgSQL": "#336790",
     "PowerShell": "#012456",
     "Python": "#3572a5",
     "QML": "#44a51c",
+    "RenderScript": null,
+    "Ruby": "#701516",
     "Rust": "#dea584",
     "SCSS": "#c6538c",
     "Shell": "#89e051",
+    "Smarty": "#f0c040",
+    "Svelte": "#ff3e00",
+    "Swift": "#f05138",
     "TypeScript": "#3178c6",
+    "Vue": "#41b883",
     "Zig": "#ec915c"
   },
   "days": [
@@ -62,35 +93,44 @@
       "date": "2021-10-24",
       "total": 6,
       "by_language": {
-        "Python": 6
+        "Java": 1,
+        "Python": 3,
+        "TypeScript": 2
       }
     },
     {
       "date": "2021-10-25",
       "total": 16,
       "by_language": {
-        "Python": 16
+        "Java": 2,
+        "Python": 7,
+        "TypeScript": 7
       }
     },
     {
       "date": "2021-10-26",
       "total": 7,
       "by_language": {
-        "Python": 7
+        "Java": 1,
+        "Python": 3,
+        "TypeScript": 3
       }
     },
     {
       "date": "2021-10-27",
       "total": 7,
       "by_language": {
-        "Python": 7
+        "Python": 4,
+        "TypeScript": 3
       }
     },
     {
       "date": "2021-10-28",
       "total": 6,
       "by_language": {
-        "Python": 6
+        "Java": 1,
+        "Python": 3,
+        "TypeScript": 2
       }
     },
     {
@@ -241,8 +281,8 @@
       "date": "2022-03-08",
       "total": 3,
       "by_language": {
-        "HTML": 1,
-        "JavaScript": 2
+        "HTML": 2,
+        "JavaScript": 1
       }
     },
     {
@@ -337,7 +377,9 @@
       "date": "2022-05-14",
       "total": 5,
       "by_language": {
-        "Python": 5
+        "Java": 1,
+        "Python": 3,
+        "TypeScript": 1
       }
     },
     {
@@ -374,21 +416,24 @@
       "date": "2022-09-14",
       "total": 13,
       "by_language": {
-        "HTML": 13
+        "CSS": 1,
+        "HTML": 12
       }
     },
     {
       "date": "2022-09-15",
       "total": 8,
       "by_language": {
-        "HTML": 8
+        "CSS": 1,
+        "HTML": 7
       }
     },
     {
       "date": "2022-09-16",
       "total": 14,
       "by_language": {
-        "HTML": 14
+        "CSS": 1,
+        "HTML": 13
       }
     },
     {
@@ -402,7 +447,8 @@
       "date": "2022-09-18",
       "total": 3,
       "by_language": {
-        "JavaScript": 2
+        "JavaScript": 1,
+        "Svelte": 1
       }
     },
     {
@@ -423,7 +469,8 @@
       "date": "2022-09-22",
       "total": 3,
       "by_language": {
-        "Python": 3
+        "Python": 2,
+        "TypeScript": 1
       }
     },
     {
@@ -435,7 +482,7 @@
       "date": "2022-09-24",
       "total": 1,
       "by_language": {
-        "Python": 1
+        "TypeScript": 1
       }
     },
     {
@@ -449,7 +496,9 @@
       "date": "2022-09-27",
       "total": 6,
       "by_language": {
-        "Python": 6
+        "Java": 1,
+        "Python": 2,
+        "TypeScript": 3
       }
     },
     {
@@ -463,21 +512,24 @@
       "date": "2022-10-07",
       "total": 5,
       "by_language": {
-        "PHP": 5
+        "CSS": 1,
+        "PHP": 4
       }
     },
     {
       "date": "2022-10-08",
       "total": 8,
       "by_language": {
-        "PHP": 8
+        "CSS": 2,
+        "PHP": 6
       }
     },
     {
       "date": "2022-10-09",
       "total": 3,
       "by_language": {
-        "PHP": 3
+        "Hack": 1,
+        "PHP": 2
       }
     },
     {
@@ -491,56 +543,65 @@
       "date": "2022-10-14",
       "total": 17,
       "by_language": {
-        "PHP": 17
+        "CSS": 4,
+        "PHP": 13
       }
     },
     {
       "date": "2022-10-17",
       "total": 3,
       "by_language": {
-        "PHP": 3
+        "CSS": 1,
+        "PHP": 2
       }
     },
     {
       "date": "2022-10-18",
       "total": 2,
       "by_language": {
-        "PHP": 2
+        "Hack": 1,
+        "PHP": 1
       }
     },
     {
       "date": "2022-10-21",
       "total": 4,
       "by_language": {
-        "PHP": 4
+        "CSS": 1,
+        "PHP": 3
       }
     },
     {
       "date": "2022-11-08",
       "total": 7,
       "by_language": {
-        "PHP": 7
+        "CSS": 1,
+        "PHP": 6
       }
     },
     {
       "date": "2022-11-09",
       "total": 15,
       "by_language": {
-        "PHP": 15
+        "CSS": 3,
+        "Hack": 1,
+        "PHP": 11
       }
     },
     {
       "date": "2022-11-10",
       "total": 7,
       "by_language": {
-        "PHP": 7
+        "CSS": 2,
+        "PHP": 5
       }
     },
     {
       "date": "2022-11-12",
       "total": 15,
       "by_language": {
-        "PHP": 15
+        "CSS": 3,
+        "PHP": 12
       }
     },
     {
@@ -554,42 +615,49 @@
       "date": "2022-11-15",
       "total": 12,
       "by_language": {
-        "PHP": 12
+        "CSS": 2,
+        "Hack": 1,
+        "PHP": 9
       }
     },
     {
       "date": "2022-11-16",
       "total": 2,
       "by_language": {
-        "PHP": 2
+        "CSS": 1,
+        "PHP": 1
       }
     },
     {
       "date": "2022-11-18",
       "total": 6,
       "by_language": {
-        "PHP": 6
+        "CSS": 1,
+        "PHP": 5
       }
     },
     {
       "date": "2022-11-29",
       "total": 3,
       "by_language": {
-        "PHP": 3
+        "CSS": 1,
+        "PHP": 2
       }
     },
     {
       "date": "2022-12-01",
       "total": 5,
       "by_language": {
-        "PHP": 5
+        "Hack": 1,
+        "PHP": 4
       }
     },
     {
       "date": "2022-12-02",
       "total": 2,
       "by_language": {
-        "PHP": 2
+        "CSS": 1,
+        "PHP": 1
       }
     },
     {
@@ -603,23 +671,28 @@
       "date": "2022-12-10",
       "total": 8,
       "by_language": {
-        "PHP": 8
+        "CSS": 2,
+        "PHP": 6
       }
     },
     {
       "date": "2022-12-13",
       "total": 4,
       "by_language": {
-        "Python": 4
+        "Python": 2,
+        "TypeScript": 2
       }
     },
     {
       "date": "2022-12-14",
       "total": 8,
       "by_language": {
-        "JavaScript": 4,
-        "PHP": 2,
-        "Python": 2
+        "CSS": 1,
+        "HTML": 2,
+        "Java": 1,
+        "JavaScript": 2,
+        "PHP": 1,
+        "TypeScript": 1
       }
     },
     {
@@ -633,15 +706,16 @@
       "date": "2022-12-18",
       "total": 3,
       "by_language": {
-        "JavaScript": 2,
-        "Python": 1
+        "JavaScript": 1,
+        "Python": 1,
+        "Svelte": 1
       }
     },
     {
       "date": "2022-12-20",
       "total": 1,
       "by_language": {
-        "JavaScript": 1
+        "Svelte": 1
       }
     },
     {
@@ -655,7 +729,8 @@
       "date": "2022-12-27",
       "total": 2,
       "by_language": {
-        "Python": 2
+        "Python": 1,
+        "TypeScript": 1
       }
     },
     {
@@ -668,21 +743,25 @@
       "date": "2023-01-16",
       "total": 3,
       "by_language": {
-        "Python": 3
+        "Java": 1,
+        "Python": 1,
+        "TypeScript": 1
       }
     },
     {
       "date": "2023-01-23",
       "total": 3,
       "by_language": {
-        "Python": 3
+        "Python": 1,
+        "TypeScript": 2
       }
     },
     {
       "date": "2023-01-24",
       "total": 2,
       "by_language": {
-        "Python": 2
+        "Python": 1,
+        "TypeScript": 1
       }
     },
     {
@@ -726,7 +805,8 @@
       "date": "2023-02-11",
       "total": 9,
       "by_language": {
-        "PHP": 9
+        "CSS": 1,
+        "PHP": 8
       }
     },
     {
@@ -739,21 +819,26 @@
       "date": "2023-02-16",
       "total": 9,
       "by_language": {
-        "PHP": 9
+        "Dockerfile": 1,
+        "PHP": 8
       }
     },
     {
       "date": "2023-02-19",
       "total": 7,
       "by_language": {
-        "Python": 7
+        "Java": 1,
+        "Python": 3,
+        "TypeScript": 3
       }
     },
     {
       "date": "2023-02-20",
       "total": 4,
       "by_language": {
-        "Python": 4
+        "Java": 1,
+        "Python": 2,
+        "TypeScript": 1
       }
     },
     {
@@ -761,14 +846,15 @@
       "total": 8,
       "by_language": {
         "PHP": 2,
-        "Python": 6
+        "Python": 3,
+        "TypeScript": 3
       }
     },
     {
       "date": "2023-02-22",
       "total": 1,
       "by_language": {
-        "Python": 1
+        "Java": 1
       }
     },
     {
@@ -837,14 +923,16 @@
       "date": "2023-05-16",
       "total": 6,
       "by_language": {
-        "JavaScript": 6
+        "JavaScript": 5,
+        "PLpgSQL": 1
       }
     },
     {
       "date": "2023-05-17",
       "total": 6,
       "by_language": {
-        "JavaScript": 6
+        "JavaScript": 5,
+        "PLpgSQL": 1
       }
     },
     {
@@ -858,21 +946,24 @@
       "date": "2023-05-19",
       "total": 4,
       "by_language": {
-        "JavaScript": 4
+        "JavaScript": 3,
+        "PLpgSQL": 1
       }
     },
     {
       "date": "2023-05-22",
       "total": 5,
       "by_language": {
-        "JavaScript": 5
+        "JavaScript": 4,
+        "PLpgSQL": 1
       }
     },
     {
       "date": "2023-05-23",
       "total": 11,
       "by_language": {
-        "JavaScript": 11
+        "JavaScript": 9,
+        "PLpgSQL": 2
       }
     },
     {
@@ -886,63 +977,73 @@
       "date": "2023-05-25",
       "total": 7,
       "by_language": {
-        "JavaScript": 7
+        "JavaScript": 6,
+        "PLpgSQL": 1
       }
     },
     {
       "date": "2023-05-26",
       "total": 4,
       "by_language": {
-        "JavaScript": 4
+        "JavaScript": 3,
+        "PLpgSQL": 1
       }
     },
     {
       "date": "2023-05-29",
       "total": 4,
       "by_language": {
-        "JavaScript": 4
+        "HTML": 1,
+        "JavaScript": 3
       }
     },
     {
       "date": "2023-05-30",
       "total": 7,
       "by_language": {
-        "JavaScript": 7
+        "JavaScript": 6,
+        "PLpgSQL": 1
       }
     },
     {
       "date": "2023-05-31",
       "total": 4,
       "by_language": {
-        "JavaScript": 4
+        "JavaScript": 3,
+        "PLpgSQL": 1
       }
     },
     {
       "date": "2023-06-01",
       "total": 14,
       "by_language": {
-        "JavaScript": 14
+        "CSS": 1,
+        "JavaScript": 11,
+        "PLpgSQL": 2
       }
     },
     {
       "date": "2023-06-02",
       "total": 14,
       "by_language": {
-        "JavaScript": 14
+        "JavaScript": 12,
+        "PLpgSQL": 2
       }
     },
     {
       "date": "2023-06-06",
       "total": 2,
       "by_language": {
-        "JavaScript": 2
+        "JavaScript": 1,
+        "PLpgSQL": 1
       }
     },
     {
       "date": "2023-06-07",
       "total": 5,
       "by_language": {
-        "JavaScript": 5
+        "JavaScript": 4,
+        "PLpgSQL": 1
       }
     },
     {
@@ -956,35 +1057,40 @@
       "date": "2023-06-09",
       "total": 9,
       "by_language": {
-        "JavaScript": 9
+        "JavaScript": 7,
+        "PLpgSQL": 2
       }
     },
     {
       "date": "2023-06-12",
       "total": 14,
       "by_language": {
-        "JavaScript": 14
+        "JavaScript": 12,
+        "PLpgSQL": 2
       }
     },
     {
       "date": "2023-06-13",
       "total": 8,
       "by_language": {
-        "JavaScript": 8
+        "JavaScript": 7,
+        "PLpgSQL": 1
       }
     },
     {
       "date": "2023-06-14",
       "total": 8,
       "by_language": {
-        "JavaScript": 8
+        "JavaScript": 6,
+        "PLpgSQL": 2
       }
     },
     {
       "date": "2023-06-15",
       "total": 10,
       "by_language": {
-        "JavaScript": 10
+        "JavaScript": 8,
+        "PLpgSQL": 2
       }
     },
     {
@@ -998,7 +1104,8 @@
       "date": "2023-06-19",
       "total": 4,
       "by_language": {
-        "JavaScript": 4
+        "JavaScript": 3,
+        "PLpgSQL": 1
       }
     },
     {
@@ -1012,14 +1119,16 @@
       "date": "2023-06-21",
       "total": 6,
       "by_language": {
-        "JavaScript": 6
+        "JavaScript": 5,
+        "PLpgSQL": 1
       }
     },
     {
       "date": "2023-06-22",
       "total": 3,
       "by_language": {
-        "JavaScript": 3
+        "HTML": 1,
+        "JavaScript": 2
       }
     },
     {
@@ -1033,28 +1142,32 @@
       "date": "2023-06-26",
       "total": 3,
       "by_language": {
-        "JavaScript": 3
+        "JavaScript": 2,
+        "PLpgSQL": 1
       }
     },
     {
       "date": "2023-06-27",
       "total": 4,
       "by_language": {
-        "JavaScript": 4
+        "JavaScript": 3,
+        "PLpgSQL": 1
       }
     },
     {
       "date": "2023-06-28",
       "total": 13,
       "by_language": {
-        "JavaScript": 13
+        "JavaScript": 11,
+        "PLpgSQL": 2
       }
     },
     {
       "date": "2023-06-29",
       "total": 5,
       "by_language": {
-        "JavaScript": 4,
+        "JavaScript": 3,
+        "PLpgSQL": 1,
         "TypeScript": 1
       }
     },
@@ -1062,14 +1175,16 @@
       "date": "2023-06-30",
       "total": 12,
       "by_language": {
-        "JavaScript": 12
+        "JavaScript": 10,
+        "PLpgSQL": 2
       }
     },
     {
       "date": "2023-07-03",
       "total": 7,
       "by_language": {
-        "JavaScript": 7
+        "JavaScript": 6,
+        "PLpgSQL": 1
       }
     },
     {
@@ -1083,119 +1198,140 @@
       "date": "2023-07-05",
       "total": 5,
       "by_language": {
-        "JavaScript": 5
+        "JavaScript": 4,
+        "PLpgSQL": 1
       }
     },
     {
       "date": "2023-07-06",
       "total": 10,
       "by_language": {
-        "JavaScript": 10
+        "JavaScript": 8,
+        "PLpgSQL": 2
       }
     },
     {
       "date": "2023-07-07",
       "total": 8,
       "by_language": {
-        "JavaScript": 8
+        "CSS": 1,
+        "JavaScript": 6,
+        "PLpgSQL": 1
       }
     },
     {
       "date": "2023-07-10",
       "total": 6,
       "by_language": {
-        "JavaScript": 6
+        "JavaScript": 5,
+        "PLpgSQL": 1
       }
     },
     {
       "date": "2023-07-11",
       "total": 10,
       "by_language": {
-        "JavaScript": 10
+        "JavaScript": 8,
+        "PLpgSQL": 2
       }
     },
     {
       "date": "2023-07-12",
       "total": 8,
       "by_language": {
-        "JavaScript": 8
+        "JavaScript": 7,
+        "PLpgSQL": 1
       }
     },
     {
       "date": "2023-08-07",
       "total": 4,
       "by_language": {
-        "Python": 4
+        "Python": 2,
+        "TypeScript": 2
       }
     },
     {
       "date": "2023-08-18",
       "total": 3,
       "by_language": {
-        "Python": 3
+        "Java": 1,
+        "Python": 1,
+        "TypeScript": 1
       }
     },
     {
       "date": "2023-08-19",
       "total": 5,
       "by_language": {
-        "Python": 5
+        "Python": 3,
+        "TypeScript": 2
       }
     },
     {
       "date": "2023-08-20",
       "total": 7,
       "by_language": {
-        "Python": 6
+        "Java": 1,
+        "Python": 2,
+        "TypeScript": 3
       }
     },
     {
       "date": "2023-08-21",
       "total": 5,
       "by_language": {
-        "Python": 5
+        "Python": 3,
+        "TypeScript": 2
       }
     },
     {
       "date": "2023-08-22",
       "total": 1,
       "by_language": {
-        "Python": 1
+        "Java": 1
       }
     },
     {
       "date": "2023-08-23",
       "total": 2,
       "by_language": {
-        "Python": 2
+        "Python": 1,
+        "TypeScript": 1
       }
     },
     {
       "date": "2023-08-24",
       "total": 2,
       "by_language": {
-        "Python": 2
+        "Python": 1,
+        "TypeScript": 1
       }
     },
     {
       "date": "2023-08-26",
       "total": 3,
       "by_language": {
-        "Python": 3
+        "Java": 1,
+        "Python": 1,
+        "TypeScript": 1
       }
     },
     {
       "date": "2023-08-28",
       "total": 5,
       "by_language": {
-        "Python": 5
+        "Python": 3,
+        "TypeScript": 2
       }
     },
     {
       "date": "2023-08-29",
       "total": 4,
       "by_language": {
-        "Python": 4
+        "Java": 1,
+        "Python": 1,
+        "TypeScript": 2
       }
     },
     {
@@ -1209,21 +1345,24 @@
       "date": "2023-08-31",
       "total": 2,
       "by_language": {
-        "Python": 2
+        "Python": 1,
+        "TypeScript": 1
       }
     },
     {
       "date": "2023-09-01",
       "total": 5,
       "by_language": {
-        "Python": 5
+        "Java": 1,
+        "Python": 2,
+        "TypeScript": 2
       }
     },
     {
       "date": "2023-09-02",
       "total": 1,
       "by_language": {
-        "Python": 1
+        "TypeScript": 1
       }
     },
     {
@@ -1237,7 +1376,7 @@
       "date": "2023-09-04",
       "total": 1,
       "by_language": {
-        "Python": 1
+        "TypeScript": 1
       }
     },
     {
@@ -1251,7 +1390,7 @@
       "date": "2023-09-06",
       "total": 1,
       "by_language": {
-        "Python": 1
+        "TypeScript": 1
       }
     },
     {
@@ -1265,36 +1404,42 @@
       "date": "2023-09-08",
       "total": 10,
       "by_language": {
-        "Java": 7,
-        "Python": 3
+        "Java": 6,
+        "JavaScript": 2,
+        "Python": 1,
+        "TypeScript": 1
       }
     },
     {
       "date": "2023-09-09",
       "total": 8,
       "by_language": {
-        "Java": 8
+        "Java": 5,
+        "JavaScript": 3
       }
     },
     {
       "date": "2023-09-10",
       "total": 2,
       "by_language": {
-        "Java": 2
+        "Java": 1,
+        "JavaScript": 1
       }
     },
     {
       "date": "2023-09-11",
       "total": 2,
       "by_language": {
-        "Python": 2
+        "Python": 1,
+        "TypeScript": 1
       }
     },
     {
       "date": "2023-09-12",
       "total": 2,
       "by_language": {
-        "Python": 2
+        "Python": 1,
+        "TypeScript": 1
       }
     },
     {
@@ -1315,22 +1460,23 @@
       "date": "2023-09-17",
       "total": 1,
       "by_language": {
-        "Java": 1
+        "JavaScript": 1
       }
     },
     {
       "date": "2023-09-20",
       "total": 9,
       "by_language": {
-        "Java": 7,
-        "JavaScript": 2
+        "Java": 5,
+        "JavaScript": 4
       }
     },
     {
       "date": "2023-09-21",
       "total": 3,
       "by_language": {
-        "JavaScript": 3
+        "CSS": 1,
+        "JavaScript": 2
       }
     },
     {
@@ -1344,14 +1490,16 @@
       "date": "2023-09-23",
       "total": 2,
       "by_language": {
-        "Java": 2
+        "Java": 1,
+        "JavaScript": 1
       }
     },
     {
       "date": "2023-09-25",
       "total": 2,
       "by_language": {
-        "Java": 2
+        "Java": 1,
+        "JavaScript": 1
       }
     },
     {
@@ -1365,22 +1513,25 @@
       "date": "2023-09-28",
       "total": 11,
       "by_language": {
-        "Java": 6,
-        "JavaScript": 5
+        "HTML": 1,
+        "Java": 3,
+        "JavaScript": 7
       }
     },
     {
       "date": "2023-09-29",
       "total": 13,
       "by_language": {
-        "Java": 13
+        "Java": 9,
+        "JavaScript": 4
       }
     },
     {
       "date": "2023-10-02",
       "total": 2,
       "by_language": {
-        "Python": 2
+        "Java": 1,
+        "TypeScript": 1
       }
     },
     {
@@ -1395,7 +1546,8 @@
       "total": 9,
       "by_language": {
         "GDScript": 7,
-        "Java": 2
+        "Java": 1,
+        "JavaScript": 1
       }
     },
     {
@@ -1451,7 +1603,8 @@
       "date": "2023-10-24",
       "total": 2,
       "by_language": {
-        "JavaScript": 2
+        "CSS": 1,
+        "JavaScript": 1
       }
     },
     {
@@ -1655,7 +1808,8 @@
       "date": "2024-01-02",
       "total": 2,
       "by_language": {
-        "Python": 2
+        "Python": 1,
+        "TypeScript": 1
       }
     },
     {
@@ -1669,14 +1823,15 @@
       "date": "2024-01-04",
       "total": 1,
       "by_language": {
-        "Python": 1
+        "TypeScript": 1
       }
     },
     {
       "date": "2024-01-05",
       "total": 2,
       "by_language": {
-        "Python": 2
+        "Python": 1,
+        "TypeScript": 1
       }
     },
     {
@@ -1701,7 +1856,8 @@
       "date": "2024-01-22",
       "total": 8,
       "by_language": {
-        "Python": 2
+        "Java": 1,
+        "Python": 1
       },
       "private": 5
     },
@@ -1709,7 +1865,7 @@
       "date": "2024-01-23",
       "total": 1,
       "by_language": {
-        "Python": 1
+        "TypeScript": 1
       }
     },
     {
@@ -1789,21 +1945,25 @@
       "date": "2024-04-03",
       "total": 5,
       "by_language": {
-        "Python": 5
+        "Python": 3,
+        "TypeScript": 2
       }
     },
     {
       "date": "2024-04-04",
       "total": 2,
       "by_language": {
-        "Python": 2
+        "Python": 1,
+        "TypeScript": 1
       }
     },
     {
       "date": "2024-04-05",
       "total": 5,
       "by_language": {
-        "Python": 5
+        "Java": 1,
+        "Python": 2,
+        "TypeScript": 2
       }
     },
     {
@@ -1817,7 +1977,7 @@
       "date": "2024-04-07",
       "total": 1,
       "by_language": {
-        "Python": 1
+        "TypeScript": 1
       }
     },
     {
@@ -1831,8 +1991,8 @@
       "date": "2024-04-09",
       "total": 4,
       "by_language": {
-        "JavaScript": 1,
-        "Python": 1
+        "Java": 1,
+        "JavaScript": 1
       },
       "private": 2
     },
@@ -1846,7 +2006,8 @@
       "date": "2024-04-11",
       "total": 3,
       "by_language": {
-        "JavaScript": 3
+        "CSS": 1,
+        "JavaScript": 2
       }
     },
     {
@@ -1867,21 +2028,24 @@
       "date": "2024-04-16",
       "total": 6,
       "by_language": {
-        "PHP": 6
+        "CSS": 1,
+        "PHP": 5
       }
     },
     {
       "date": "2024-04-17",
       "total": 12,
       "by_language": {
-        "PHP": 12
+        "Hack": 1,
+        "PHP": 11
       }
     },
     {
       "date": "2024-04-18",
       "total": 11,
       "by_language": {
-        "PHP": 11
+        "CSS": 1,
+        "PHP": 10
       }
     },
     {
@@ -1902,14 +2066,15 @@
       "date": "2024-04-23",
       "total": 1,
       "by_language": {
-        "PHP": 1
+        "CSS": 1
       }
     },
     {
       "date": "2024-04-25",
       "total": 4,
       "by_language": {
-        "JavaScript": 4
+        "HTML": 1,
+        "JavaScript": 3
       }
     },
     {
@@ -2035,7 +2200,7 @@
       "date": "2024-09-29",
       "total": 1,
       "by_language": {
-        "JavaScript": 1
+        "CSS": 1
       }
     },
     {
@@ -2090,7 +2255,8 @@
       "date": "2024-12-03",
       "total": 15,
       "by_language": {
-        "PHP": 15
+        "Blade": 1,
+        "PHP": 14
       }
     },
     {
@@ -2118,7 +2284,7 @@
       "date": "2024-12-11",
       "total": 1,
       "by_language": {
-        "PHP": 1
+        "Blade": 1
       }
     },
     {
@@ -2146,7 +2312,8 @@
       "date": "2025-01-10",
       "total": 11,
       "by_language": {
-        "PHP": 11
+        "CSS": 1,
+        "PHP": 10
       }
     },
     {
@@ -2179,8 +2346,9 @@
       "date": "2025-01-29",
       "total": 6,
       "by_language": {
+        "Blade": 1,
         "JavaScript": 1,
-        "PHP": 5
+        "PHP": 4
       }
     },
     {
@@ -2266,7 +2434,9 @@
       "date": "2025-03-10",
       "total": 7,
       "by_language": {
-        "Python": 7
+        "CSS": 2,
+        "HTML": 1,
+        "Python": 4
       }
     },
     {
@@ -2287,7 +2457,8 @@
       "date": "2025-03-13",
       "total": 4,
       "by_language": {
-        "PowerShell": 4
+        "PowerShell": 3,
+        "Shell": 1
       }
     },
     {
@@ -2331,7 +2502,8 @@
       "date": "2025-04-03",
       "total": 4,
       "by_language": {
-        "TypeScript": 4
+        "SCSS": 1,
+        "TypeScript": 3
       }
     },
     {
@@ -2354,14 +2526,15 @@
       "total": 5,
       "by_language": {
         "Haskell": 1,
-        "Shell": 4
+        "Python": 2,
+        "Shell": 2
       }
     },
     {
       "date": "2025-04-24",
       "total": 1,
       "by_language": {
-        "TypeScript": 1
+        "CSS": 1
       }
     },
     {
@@ -2383,15 +2556,17 @@
       "date": "2025-05-13",
       "total": 8,
       "by_language": {
+        "CSS": 1,
         "PHP": 1,
-        "TypeScript": 7
+        "TypeScript": 6
       }
     },
     {
       "date": "2025-05-14",
       "total": 10,
       "by_language": {
-        "PHP": 6,
+        "Blade": 1,
+        "PHP": 5,
         "TypeScript": 4
       }
     },
@@ -2413,7 +2588,8 @@
       "date": "2025-06-02",
       "total": 29,
       "by_language": {
-        "TypeScript": 29
+        "CSS": 1,
+        "TypeScript": 28
       }
     },
     {
@@ -2426,8 +2602,9 @@
       "date": "2025-06-06",
       "total": 16,
       "by_language": {
+        "JavaScript": 1,
         "PHP": 5,
-        "TypeScript": 11
+        "TypeScript": 10
       }
     },
     {
@@ -2532,7 +2709,8 @@
       "date": "2025-10-18",
       "total": 8,
       "by_language": {
-        "TypeScript": 8
+        "JavaScript": 1,
+        "TypeScript": 7
       }
     },
     {
@@ -2581,7 +2759,8 @@
       "date": "2025-10-26",
       "total": 5,
       "by_language": {
-        "TypeScript": 5
+        "JavaScript": 1,
+        "TypeScript": 4
       }
     },
     {
@@ -2616,7 +2795,8 @@
       "date": "2025-11-08",
       "total": 4,
       "by_language": {
-        "TypeScript": 4
+        "JavaScript": 1,
+        "TypeScript": 3
       }
     },
     {
@@ -2641,7 +2821,8 @@
       "date": "2025-12-14",
       "total": 5,
       "by_language": {
-        "Dart": 5
+        "Dart": 4,
+        "JavaScript": 1
       }
     },
     {
@@ -2768,7 +2949,8 @@
       "total": 8,
       "by_language": {
         "Java": 1,
-        "Python": 5
+        "JavaScript": 2,
+        "Python": 3
       },
       "private": 2
     },
@@ -2776,7 +2958,8 @@
       "date": "2026-02-12",
       "total": 6,
       "by_language": {
-        "Java": 3,
+        "Dockerfile": 1,
+        "Java": 2,
         "Python": 3
       }
     },
@@ -2947,7 +3130,8 @@
       "date": "2026-04-16",
       "total": 10,
       "by_language": {
-        "HTML": 2
+        "HTML": 1,
+        "JavaScript": 1
       },
       "private": 8
     },
@@ -2961,7 +3145,8 @@
       "date": "2026-04-26",
       "total": 16,
       "by_language": {
-        "Kotlin": 16
+        "HTML": 1,
+        "Kotlin": 15
       }
     },
     {
@@ -3038,7 +3223,9 @@
       "date": "2026-05-29",
       "total": 5,
       "by_language": {
-        "PHP": 5
+        "Java": 1,
+        "JavaScript": 1,
+        "PHP": 3
       }
     },
     {
@@ -3052,7 +3239,8 @@
       "date": "2026-06-01",
       "total": 4,
       "by_language": {
-        "Kotlin": 3
+        "HTML": 1,
+        "Kotlin": 2
       }
     },
     {
@@ -3080,7 +3268,8 @@
       "date": "2026-06-18",
       "total": 6,
       "by_language": {
-        "JavaScript": 2,
+        "CSS": 1,
+        "JavaScript": 1,
         "TypeScript": 4
       }
     },
@@ -3088,7 +3277,8 @@
       "date": "2026-06-19",
       "total": 13,
       "by_language": {
-        "TypeScript": 13
+        "JavaScript": 1,
+        "TypeScript": 12
       }
     },
     {
@@ -3109,7 +3299,8 @@
       "date": "2026-06-22",
       "total": 25,
       "by_language": {
-        "TypeScript": 25
+        "JavaScript": 1,
+        "TypeScript": 24
       }
     },
     {
@@ -3123,8 +3314,10 @@
       "date": "2026-06-24",
       "total": 10,
       "by_language": {
-        "PHP": 4,
-        "TypeScript": 6
+        "Java": 1,
+        "JavaScript": 1,
+        "PHP": 3,
+        "TypeScript": 5
       }
     },
     {
@@ -3153,7 +3346,8 @@
       "date": "2026-06-28",
       "total": 16,
       "by_language": {
-        "TypeScript": 16
+        "JavaScript": 1,
+        "TypeScript": 15
       }
     },
     {
@@ -3167,7 +3361,8 @@
       "date": "2026-06-30",
       "total": 13,
       "by_language": {
-        "TypeScript": 10
+        "JavaScript": 1,
+        "TypeScript": 9
       }
     },
     {
@@ -3188,16 +3383,18 @@
       "date": "2026-07-05",
       "total": 10,
       "by_language": {
-        "TypeScript": 10
+        "Kotlin": 1,
+        "TypeScript": 9
       }
     },
     {
       "date": "2026-07-07",
       "total": 6,
       "by_language": {
+        "CSS": 1,
         "JavaScript": 1,
         "Rust": 2,
-        "TypeScript": 3
+        "TypeScript": 2
       }
     },
     {
@@ -3219,15 +3416,17 @@
       "date": "2026-07-11",
       "total": 16,
       "by_language": {
+        "Kotlin": 1,
         "QML": 7,
-        "TypeScript": 9
+        "TypeScript": 8
       }
     },
     {
       "date": "2026-07-12",
       "total": 5,
       "by_language": {
-        "TypeScript": 5
+        "Kotlin": 1,
+        "TypeScript": 4
       }
     },
     {
@@ -3241,7 +3440,8 @@
       "date": "2026-07-14",
       "total": 4,
       "by_language": {
-        "TypeScript": 4
+        "Rust": 1,
+        "TypeScript": 3
       }
     },
     {
@@ -3276,7 +3476,8 @@
       "date": "2026-07-19",
       "total": 3,
       "by_language": {
-        "TypeScript": 3
+        "Kotlin": 1,
+        "TypeScript": 2
       }
     },
     {
@@ -3297,7 +3498,8 @@
       "date": "2026-07-22",
       "total": 5,
       "by_language": {
-        "TypeScript": 5
+        "CSS": 1,
+        "TypeScript": 4
       }
     },
     {
@@ -3325,7 +3527,8 @@
       "date": "2026-07-26",
       "total": 2,
       "by_language": {
-        "TypeScript": 2
+        "Kotlin": 1,
+        "TypeScript": 1
       }
     },
     {
@@ -3367,7 +3570,7 @@
       "date": "2026-08-01",
       "total": 1,
       "by_language": {
-        "TypeScript": 1
+        "Kotlin": 1
       }
     },
     {
@@ -3435,7 +3638,8 @@
       "date": "2026-09-26",
       "total": 16,
       "by_language": {
-        "Rust": 16
+        "Rust": 13,
+        "Shell": 3
       }
     },
     {
@@ -3456,7 +3660,8 @@
       "date": "2026-10-04",
       "total": 3,
       "by_language": {
-        "Rust": 3
+        "HTML": 1,
+        "Rust": 2
       }
     },
     {
@@ -3493,7 +3698,8 @@
       "date": "2026-10-10",
       "total": 4,
       "by_language": {
-        "Rust": 4
+        "HTML": 1,
+        "Rust": 3
       }
     },
     {
@@ -3507,7 +3713,8 @@
       "date": "2026-10-13",
       "total": 3,
       "by_language": {
-        "Rust": 3
+        "HTML": 1,
+        "Rust": 2
       }
     },
     {
@@ -3535,14 +3742,16 @@
       "date": "2026-10-31",
       "total": 5,
       "by_language": {
-        "Rust": 5
+        "Fluent": 1,
+        "Rust": 4
       }
     },
     {
       "date": "2026-11-01",
       "total": 7,
       "by_language": {
-        "Rust": 7
+        "HTML": 1,
+        "Rust": 6
       }
     },
     {
@@ -3556,7 +3765,8 @@
       "date": "2026-11-03",
       "total": 6,
       "by_language": {
-        "Rust": 6
+        "JavaScript": 1,
+        "Rust": 5
       }
     },
     {
@@ -3570,7 +3780,8 @@
       "date": "2026-11-05",
       "total": 4,
       "by_language": {
-        "Rust": 4
+        "HTML": 1,
+        "Rust": 3
       }
     },
     {
@@ -3650,22 +3861,39 @@
       "date": "2026-12-03",
       "total": 22,
       "by_language": {
-        "Rust": 22
+        "HTML": 2,
+        "Rust": 20
       }
     },
     {
       "date": "2026-12-04",
       "total": 9,
       "by_language": {
-        "Rust": 9
+        "HTML": 1,
+        "Rust": 8
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "total": 1,
+      "by_language": {
+        "Rust": 1
       }
     },
     {
       "date": "2026-12-07",
-      "total": 11,
+      "total": 13,
       "by_language": {
         "Kotlin": 10,
-        "Rust": 1
+        "Rust": 3
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "total": 3,
+      "by_language": {
+        "HTML": 1,
+        "Rust": 2
       }
     }
   ],
@@ -3687,7 +3915,8 @@
     "le-mauvais-sommet",
     "tubeup",
     "exo-microservice",
-    "basic-website-for-school"
+    "basic-website-for-school",
+    "mobil-eval"
   ],
   "achievement_dates": {
     "pair-extraordinaire": [
@@ -3712,6 +3941,7 @@
     "exo-microservice": "2026-07-25",
     "exo_codeQL1": "2026-05-26",
     "le-mauvais-sommet": "2026-07-25",
+    "mobil-eval": "2026-12-09",
     "my-portfolio": "2025-11-26",
     "project-fil-rouge-backend": "2025-11-13",
     "tcd-portfolio": "2024-03-14",
