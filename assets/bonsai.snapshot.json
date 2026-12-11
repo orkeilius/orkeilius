@@ -4,9 +4,9 @@
   "account_id": 63045634,
   "range": {
     "from": "2020-01-01",
-    "to": "2026-12-09"
+    "to": "2026-12-10"
   },
-  "observed_on": "2026-12-09",
+  "observed_on": "2026-12-10",
   "collected_with": "gitbonsai 0.7.0",
   "language_colors": {
     "Assembly": "#6e4c13",
@@ -3780,8 +3780,7 @@
       "date": "2026-11-05",
       "total": 4,
       "by_language": {
-        "HTML": 1,
-        "Rust": 3
+        "Rust": 4
       }
     },
     {
@@ -3795,7 +3794,7 @@
       "date": "2026-11-08",
       "total": 1,
       "by_language": {
-        "Rust": 1
+        "HTML": 1
       }
     },
     {
@@ -3905,6 +3904,12 @@
         "Rust": 7
       },
       "private": 2
+    },
+    {
+      "date": "2026-12-10",
+      "total": 1,
+      "by_language": {},
+      "private": 1
     }
   ],
   "truncated_windows": [],
